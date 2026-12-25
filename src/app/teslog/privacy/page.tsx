@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // 앱의 실제 동작과 맞춰 쓴다 — teslog 저장소에서 외부로 보내는 항목이 바뀌면 이 문서와 시행일도 함께 고친다.
-const UPDATED = "2026-12-22";
+const UPDATED = "2026-12-25";
 
 const TRANSFERS = [
   {
@@ -35,7 +35,7 @@ const TRANSFERS = [
   {
     to: "내가 고른 앱이나 사람",
     when: "공유 기능으로 직접 보낼 때",
-    what: "운행기록부(PDF·엑셀), 차대번호·좌표·목적지 이름을 가린 진단 자료",
+    what: "운행기록부(PDF·엑셀), 돌아보기 이미지(주행 거리·횟수 같은 숫자와 기록 기간), 차대번호·좌표·목적지 이름을 가린 진단 자료",
   },
 ];
 
